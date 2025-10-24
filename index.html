@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Café Papino</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #FAF8F3;
+            color: #4E3B2B;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+        .contact-card {
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        .btn-primary {
+            background-color: #D9A26B;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #c08e5a;
+            transform: translateY(-2px);
+        }
+        .social-icon:hover {
+            transform: scale(1.1);
+        }
+        iframe {
+            filter: grayscale(20%) contrast(90%);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="index.html" class="text-2xl font-bold" style="font-family: 'Playfair Display', serif; color: #4E3B2B;">Café Papino</a>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-lg font-medium hover:text-amber-600">Accueil</a>
+                <a href="index.html#about" class="text-lg font-medium hover:text-amber-600">À propos</a>
+                <a href="index.html#menu" class="text-lg font-medium hover:text-amber-600">Menu</a>
+                <a href="index.html#gallery" class="text-lg font-medium hover:text-amber-600">Galerie</a>
+                <a href="contact.html" class="text-lg font-medium text-amber-600">Contact</a>
+            </nav>
+            
+            <div class="hidden md:block">
+                <a href="index.html#menu" class="btn-primary text-white px-6 py-2 rounded-full font-medium">Voir le menu</a>
+            </div>
+            
+            <button class="md:hidden text-2xl" id="mobile-menu-button">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-white w-full py-4 px-4 shadow-md" id="mobile-menu">
+            <div class="flex flex-col space-y-4">
+                <a href="index.html" class="text-lg hover:text-amber-600">Accueil</a>
+                <a href="index.html#about" class="text-lg hover:text-amber-600">À propos</a>
+                <a href="index.html#menu" class="text-lg hover:text-amber-600">Menu</a>
+                <a href="index.html#gallery" class="text-lg hover:text-amber-600">Galerie</a>
+                <a href="contact.html" class="text-lg text-amber-600">Contact</a>
+                <a href="index.html#menu" class="btn-primary text-white px-6 py-2 rounded-full font-medium text-center">Voir le menu</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section avec nouvelle photo -->
+    <section class="relative py-20 md:py-32 flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1511920170033-f8396924c348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="container mx-auto px-4 z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Passez nous voir</h1>
+            <p class="text-xl md:text-2xl text-white">Nous sommes toujours heureux de vous accueillir</p>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-8">
+                <!-- Contact Card -->
+                <div class="md:w-1/2">
+                    <div class="contact-card rounded-lg p-8 h-full">
+                        <h2 class="text-3xl font-bold mb-6">Nos coordonnées</h2>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="text-2xl mr-4 mt-1" style="color: #8C9A84;">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold mb-1">Adresse</h3>
+                                    <p>6701 Av. Papineau, Montréal, QC H2G 2X4</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="text-2xl mr-4 mt-1" style="color: #8C9A84;">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold mb-1">Téléphone</h3>
+                                    <p><a href="tel:+15143572566" class="hover:text-amber-600">+1 (514) 357-2566</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="text-2xl mr-4 mt-1" style="color: #8C9A84;">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold mb-1">Email</h3>
+                                    <p><a href="mailto:info@cafepapino.com" class="hover:text-amber-600">info@cafepapino.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="text-2xl mr-4 mt-1" style="color: #8C9A84;">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold mb-1">Heures d'ouverture</h3>
+                                    <p>Lundi-Vendredi: 7h-19h</p>
+                                    <p>Samedi-Dimanche: 8h-18h</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="text-2xl mr-4 mt-1" style="color: #8C9A84;">
+                                    <i class="fas fa-hashtag"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold mb-1">Suivez-nous</h3>
+                                    <div class="flex space-x-4 mt-2">
+                                        <a href="https://www.instagram.com/cafe.papino/" target="_blank" class="social-icon text-2xl hover:text-amber-600 transition-transform">
+                                            <i class="fab fa-instagram"></i>
+                                        </a>
+                                        <a href="#" class="social-icon text-2xl hover:text-amber-600 transition-transform">
+                                            <i class="fab fa-facebook"></i>
+                                        </a>
+                                        <a href="#" class="social-icon text-2xl hover:text-amber-600 transition-transform">
+                                            <i class="fab fa-twitter"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map -->
+                <div class="md:w-1/2">
+                    <div class="rounded-lg overflow-hidden h-full">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2794.789284902425!2d-73.6533889240502!3d45.53374297107568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc919b5d8dc5b3d%3A0x1c1f6a5a8f8f8f8f!2s6701%20Av.%20Papineau%2C%20Montr%C3%A9al%2C%20QC%20H2G%202X4!5e0!3m2!1sfr!2sca!4v1715383656001!5m2!1sfr!2sca" width="100%" height="100%" style="border:0; min-height: 400px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-16" style="background-color: #F5EFE6;">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="contact-card rounded-lg p-8 md:p-12">
+                <h2 class="text-3xl font-bold mb-2">Envoyez-nous un message</h2>
+                <p class="mb-8">Nous vous répondrons dans les plus brefs délais</p>
+                
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium">Nom complet *</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">Email *</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500" required>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="subject" class="block mb-2 font-medium">Sujet *</label>
+                        <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500" required>
+                    </div>
+                    
+                    <div>
+                        <label for="message" class="block mb-2 font-medium">Message *</label>
+                        <textarea id="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500" required></textarea>
+                    </div>
+                    
+                    <div class="pt-2">
+                        <button type="submit" class="btn-primary text-white px-8 py-3 rounded-full text-lg font-medium w-full md:w-auto">Envoyer le message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Nos services</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="flex flex-col items-center text-center">
+                    <div class="text-4xl mb-4" style="color: #8C9A84;">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Wi-Fi gratuit</h3>
+                    <p>Accès internet haut débit pour travailler ou vous divertir</p>
+                </div>
+                
+                <div class="flex flex-col items-center text-center">
+                    <div class="text-4xl mb-4" style="color: #8C9A84;">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Prises électriques</h3>
+                    <p>Des prises disponibles à chaque table pour vos appareils</p>
+                </div>
+                
+                <div class="flex flex-col items-center text-center">
+                    <div class="text-4xl mb-4" style="color: #8C9A84;">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Terrasse</h3>
+                    <p>Espace extérieur pour profiter du beau temps</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4" style="font-family: 'Playfair Display', serif;">Café Papino</h3>
+                    <p class="mb-4">Votre rendez-vous café & convivialité au cœur de Montréal.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/cafe.papino/" target="_blank" class="text-xl hover:text-amber-400">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-xl hover:text-amber-400">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-xl hover:text-amber-400">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Navigation</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-amber-400">Accueil</a></li>
+                        <li><a href="index.html#about" class="hover:text-amber-400">À propos</a></li>
+                        <li><a href="index.html#menu" class="hover:text-amber-400">Menu</a></li>
+                        <li><a href="index.html#gallery" class="hover:text-amber-400">Galerie</a></li>
+                        <li><a href="contact.html" class="hover:text-amber-400">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Contact</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-2 text-amber-400"></i>
+                            <span>6701 Av. Papineau, Montréal, QC H2G 2X4</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2 text-amber-400"></i>
+                            <a href="tel:+15143572566" class="hover:text-amber-400">+1 (514) 357-2566</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-amber-400"></i>
+                            <a href="mailto:info@cafepapino.com" class="hover:text-amber-400">info@cafepapino.com</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Newsletter</
+</body>
+</html>
